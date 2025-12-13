@@ -12,6 +12,9 @@ metadata:
     {{- include "common.labels" $ | nindent 4 }}
 spec:
   schedule: "{{ $job.schedule }}"
+  concurrencyPolicy: {{ $job.concurrencyPolicy | default "Forbid" }}
+  successfulJobsHistoryLimit: {{ $job.successfulJobsHistoryLimit | default 1 }}
+  failedJobsHistoryLimit: {{ $job.failedJobsHistoryLimit | default 1 }}
   jobTemplate:
     spec:
       template:
