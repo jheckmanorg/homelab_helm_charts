@@ -3,6 +3,16 @@ entries:
   homelab-helm-charts:
   - apiVersion: v2
     appVersion: 1.0.0
+    created: "2026-12-10T14:23:55.998720466Z"
+    description: Common Helm templates for my applications in my homelab
+    digest: be9ed76f7b6110a8c86ae171efcc78ae9cd455c0b11527e7cd346ded192b538f
+    name: homelab-helm-charts
+    type: library
+    urls:
+    - https://github.com/jheckmanorg/homelab_helm_charts/releases/download/homelab-helm-charts-0.7.6/homelab-helm-charts-0.7.6.tgz
+    version: 0.7.6
+  - apiVersion: v2
+    appVersion: 1.0.0
     created: "2025-12-13T22:20:54.771626457Z"
     description: Common Helm templates for my applications in my homelab
     digest: 16f5a73d6dad82455e6af9a412b99a9d443ead9547692c48a751e36812bc9d50
@@ -101,4 +111,4 @@ entries:
     urls:
     - https://github.com/jheckmanorg/homelab_helm_charts/releases/download/homelab-helm-charts-0.3.0/homelab-helm-charts-0.3.0.tgz
     version: 0.3.0
-generated: "2025-12-13T22:20:54.771672272Z"
+generated: "2026-12-10T14:23:55.998750783Z"
