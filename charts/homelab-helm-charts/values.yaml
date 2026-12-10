@@ -5,6 +5,10 @@
 # -- Number of replicas for the deployment
 replicaCount: 1
 
+# -- Deployment update strategy. Empty keeps the Kubernetes default (RollingUpdate).
+# Use `type: Recreate` for apps whose data can't be opened by two pods at once (e.g. SQLite).
+strategy: {}
+
 # -- Image pull secrets for private registries
 imagePullSecrets: []
 
